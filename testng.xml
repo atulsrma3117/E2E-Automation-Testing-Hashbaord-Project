@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="/home/jc-30/Music/Automation/Dazhboards/src/test/java/ProductData">
+        <classes>
+            <class name="ProductData.Product_Data_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Verify_Filters_Availability"/>
+                    <include name="Verify_column"/>
+                    <include name="Verify_Asc_and_desc"/>
+                    <include name="Verify_Search"/>
+                    <include name="Verify_ExportCSV"/>
+                    <include name="Create_Category"/>
+                    <include name="Product_Detail_Page"/>
+                    <include name="Active_Deactive_Product"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="/home/jc-30/Music/Automation/Dazhboards/src/test/java/SalesData">
+        <classes>
+            <class name="SalesData.Sales_Data_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Verify_Filter_Functionality"/>
+                    <include name="Verify_current_month"/>
+                    <include name="Verify_column"/>
+                    <include name="Verify_Search"/>
+                    <include name="Verify_ExportCSV"/>
+                    <include name="Verify_Total_count"/>
+                    <include name="Verify_Asc_and_desc"/>
+                    <include name="Details_Page"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true"
+          name="/home/jc-30/Music/Automation/Dazhboards/src/test/java/Invoicing/Invoice_Templates">
+        <classes>
+            <class name="Invoicing.Invoice_Templates.Add_Invoice_Templates_With_Product_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Add_Invoice_Template"/>
+                    <include name="With_selected_Product"/>
+                    <include name="Fill_bank_details"/>
+                </methods>
+            </class>
+            <class name="Invoicing.Invoice_Templates.Add_Invoice_Templates_Without_Product_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Add_Invoice_Template"/>
+                    <include name="Withnot_selected_Product"/>
+                    <include name="Fill_bank_details"/>
+                </methods>
+            </class>
+            <class name="Invoicing.Invoice_Templates.Invoice_Template_Page_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Sorting_Functionality"/>
+                    <include name="Action_icons_visibility"/>
+                    <include name="delete_Functionality"/>
+                    <include name="Edit_Functionality"/>
+                    <include name="Update_Functionality"/>
+                    <include name="Status_change_Functionality"/>
+                    <include name="search_Functionality"/>
+                    <include name="Status_filter_Functionality"/>
+                    <include name="Add_Invoice_Template_Functionality"/>
+                </methods>
+            </class>
+            <class name="Invoicing.Invoice_Templates.Validation_on_Invoice_Template_Test">
+                <methods>
+                    <include name="Login"/>
+                    <include name="Navigate_to_Invoice_Template"/>
+                    <include name="Template_creation_cancelled"/>
+                    <include name="Add_Invoice_Template"/>
+                    <include name="Not_selected_Product"/>
+                    <include name="Fill_bank_details"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
